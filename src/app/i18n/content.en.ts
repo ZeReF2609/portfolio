@@ -3,7 +3,7 @@
 
 export const USER_EN = {
   profession: 'Junior Data Analyst · Data Scientist',
-  description: 'Data Scientist with hands-on experience in data analysis, predictive modeling and data visualization to support business decisions. I work with Python (pandas, scikit-learn, matplotlib), SQL Server, Jupyter and Power BI to build data pipelines, forecasts and dashboards. My software engineering background lets me integrate data with real-world systems using Docker and Git.',
+  description: 'Data Scientist with 2+ years of experience in software development and data analysis in the manufacturing sector. I work with Python (pandas, scikit-learn), SQL Server and Power BI to build sales forecasts, KPI dashboards and automated ETL pipelines with Prefect and Docker.',
   location: 'Lima, Peru'
 };
 
@@ -14,6 +14,16 @@ export const PROJECTS_EN: Record<number, {
   description: string;
   caseStudy?: { problem: string; data: string; analysis: string; result: string };
 }> = {
+  15: {
+    title: 'ETL Pipeline with Prefect and Docker',
+    description: 'Python ETL pipelines orchestrated with Prefect that extract data from TXT files and APIs and load it into SQL Server through scheduled daily loads. Automatic alerts when a flow fails and a Docker-containerized environment (ETL and Jupyter). Feeds the team\'s Power BI dashboards. Company project (private code).',
+    caseStudy: {
+      problem: 'Data loads into SQL Server were done manually, with the risk of missed runs and errors.',
+      data: 'TXT files and API responses that must reach SQL Server every day.',
+      analysis: 'Prefect flows in Python (extract, transform, load) with scheduled daily runs and failure alerts, running in Docker containers alongside the Jupyter environment.',
+      result: 'Automatic daily loads with no manual intervention and immediate notice when something fails.'
+    }
+  },
   12: {
     title: 'Titanic — Survival Dashboard in Power BI',
     description: 'Power BI dashboard covering 891 Titanic passengers: KPIs and survival rate by class, sex, age group and port of embarkation. Semantic model with DAX measures and calculated columns, Power Query for data loading and PBIP format versioned in Git. Key insight: women survived at 4 times the rate of men (74 % vs 19 %).',
@@ -99,7 +109,7 @@ export const PROJECTS_EN: Record<number, {
 export const EXPERIENCE_EN: Record<number, { position: string; description: string }> = {
   4: {
     position: 'Junior Data Analyst',
-    description: 'Interactive Power BI dashboards connected to SQL Server, with value-per-minute analysis and operational KPIs for real-time decision-making. Sales forecasting models in Python (pandas, scikit-learn) with weekly forecasts for commercial and operational planning. Advanced SQL queries (CTEs, window functions, complex joins) for production reporting. Periodic value-per-minute projection reports to identify bottlenecks. Documentation of pipelines and Jupyter notebooks to ensure reproducibility.'
+    description: 'Python ETL pipelines orchestrated with Prefect that extract data from TXT files and APIs and load it into SQL Server through scheduled daily loads, eliminating manual processes; automatic alerts when a flow fails; ETL and Jupyter environment containerized with Docker. Interactive Power BI dashboards connected to SQL Server, with value-per-minute analysis and operational KPIs for real-time decision-making. Sales forecasting models in Python (pandas, scikit-learn) with weekly forecasts for commercial and operational planning. Advanced SQL queries (CTEs, window functions, complex joins) for production reporting. Periodic value-per-minute projection reports to identify bottlenecks.'
   },
   1: {
     position: 'Full Stack Developer',
@@ -107,7 +117,7 @@ export const EXPERIENCE_EN: Record<number, { position: string; description: stri
   },
   2: {
     position: 'Professional Internship',
-    description: 'Configured and administered databases for web applications, improving data availability by 25%. Implemented security measures that reduced vulnerabilities by 30%. Applied development best practices, achieving a 20% improvement in the stability and scalability of internal systems.'
+    description: 'Configured and administered databases (SQL Server, MySQL) for web applications, improving data availability by 25%. Implemented security measures that reduced vulnerabilities by 30%. Applied development best practices, achieving a 20% improvement in the stability and scalability of internal systems.'
   },
   3: {
     position: 'Pre-professional Internship',
@@ -120,6 +130,7 @@ export const SKILL_CATEGORIES_EN: Record<string, string> = {
   'Bases de Datos & SQL': 'Databases & SQL',
   'Visualización & BI': 'Visualization & BI',
   'Desarrollo de Software': 'Software Development',
+  'Ingeniería de Datos': 'Data Engineering',
   'DevOps & Herramientas': 'DevOps & Tools',
   'Industrial & Metodologías': 'Industrial & Methodologies'
 };
@@ -128,6 +139,8 @@ export const SKILLS_EN: Record<string, string> = {
   'SQL avanzado (CTEs, ventanas)': 'Advanced SQL (CTEs, window functions)',
   'Modelado de datos': 'Data modeling',
   'Excel avanzado': 'Advanced Excel',
+  'ETL con Python': 'Python ETL',
+  'Integración de APIs': 'API integration',
   'Lectura de PLC': 'PLC data acquisition',
   'Monitoreo eléctrico': 'Electrical monitoring',
   'Automatización': 'Automation'
@@ -136,13 +149,12 @@ export const SKILLS_EN: Record<string, string> = {
 // Keyed by institution name
 export const EDUCATION_EN: Record<string, { degree: string; period: string }> = {
   'Universidad Privada del Norte': { degree: 'Computer Systems Engineering', period: 'Mar 2025 – Present' },
-  'Instituto Sinergia': { degree: 'Software Engineering', period: 'May 2025 – Jan 2026' },
   'Instituto Superior Tecnológico Cibertec': { degree: 'Computing and Information Technology', period: 'Oct 2020 – Dec 2024' }
 };
 
 export const LANGUAGES_EN: { name: string; level: string }[] = [
   { name: 'Spanish', level: 'Native' },
-  { name: 'English', level: 'B1 (Cibertec)' }
+  { name: 'English', level: 'Basic' }
 ];
 
 export const EVENTS_EN: Record<number, { date: string; description: string; title?: string }> = {

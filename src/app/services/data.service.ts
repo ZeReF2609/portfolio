@@ -28,7 +28,7 @@ export class DataService {
     const user: User = {
       name: 'Wilder Rojas',
       profession: 'Analista de Datos Junior · Científico de Datos',
-      description: 'Científico de Datos con experiencia práctica en análisis, modelado predictivo y visualización de datos para la toma de decisiones de negocio. Trabajo con Python (pandas, scikit-learn, matplotlib), SQL Server, Jupyter y Power BI para construir pipelines de datos, proyecciones y dashboards. Mi base en ingeniería de software me permite integrar los datos con sistemas reales usando Docker y Git.',
+      description: 'Científico de Datos con más de 2 años de experiencia en desarrollo de software y análisis de datos en el sector manufacturero. Trabajo con Python (pandas, scikit-learn), SQL Server y Power BI para construir proyecciones de ventas, dashboards de KPIs y pipelines ETL automatizados con Prefect y Docker.',
       email: 'wilderrojasmarin@gmail.com',
       location: 'Lima, Perú',
       profileImage: 'assets/images/profile.webp',
@@ -43,6 +43,20 @@ export class DataService {
 
   getProjects(): Project[] {
     const projects: Project[] = [
+      {
+        id: 15,
+        title: 'Pipeline ETL con Prefect y Docker',
+        description: 'Pipelines ETL en Python orquestados con Prefect que extraen datos de archivos TXT y APIs y los cargan en SQL Server con cargas diarias programadas. Alertas automáticas cuando un flujo falla y entorno contenerizado con Docker (ETL y Jupyter). Alimenta los dashboards de Power BI del área. Proyecto de empresa (código privado).',
+        image: 'assets/project/etl_prefect_arch.svg',
+        technologies: ['Python', 'Prefect', 'Docker', 'SQL Server', 'Jupyter', 'APIs', 'Power BI'],
+        category: 'Data',
+        caseStudy: {
+          problem: 'Las cargas de datos a SQL Server se hacían de forma manual, con riesgo de olvidos y errores.',
+          data: 'Archivos TXT y respuestas de APIs que deben llegar cada día a SQL Server.',
+          analysis: 'Flujos de Prefect en Python (extraer, transformar, cargar) con ejecución diaria programada y alertas ante fallos, corriendo en contenedores Docker junto al entorno de Jupyter.',
+          result: 'Cargas diarias automáticas sin intervención manual y aviso inmediato cuando algo falla.'
+        }
+      },
       {
         id: 12,
         title: 'Titanic — Dashboard de supervivencia en Power BI',
@@ -387,6 +401,7 @@ export class DataService {
       group('Bases de Datos & SQL', ['SQL Server', 'SQL avanzado (CTEs, ventanas)', 'MySQL', 'MongoDB']),
       group('Visualización & BI', ['Power BI', 'DAX', 'Modelado de datos', 'Excel avanzado']),
       group('Desarrollo de Software', ['Java', 'C# / .NET', 'TypeScript', 'Angular', 'Flutter / Dart', 'FastAPI']),
+      group('Ingeniería de Datos', ['ETL con Python', 'Prefect', 'Integración de APIs']),
       group('DevOps & Herramientas', ['Docker', 'Git', 'GitHub', 'GitLab', 'VS Code', 'Visual Studio']),
       group('Industrial & Metodologías', ['Lectura de PLC', 'Monitoreo eléctrico', 'Automatización', 'Scrum', 'Kanban', 'PMBOK'])
     ];
@@ -395,7 +410,6 @@ export class DataService {
   getEducation(): Education[] {
     const education: Education[] = [
       { institution: 'Universidad Privada del Norte', degree: 'Ingeniería de Sistemas Computacionales', period: 'Mar 2025 – En curso' },
-      { institution: 'Instituto Sinergia', degree: 'Ingeniería de Software', period: 'May 2025 – Ene 2026' },
       { institution: 'Instituto Superior Tecnológico Cibertec', degree: 'Computación e Informática', period: 'Oct 2020 – Dic 2024' }
     ];
     if (!this.en) return education;
@@ -406,7 +420,7 @@ export class DataService {
     if (this.en) return LANGUAGES_EN.map(l => ({ ...l }));
     return [
       { name: 'Español', level: 'Nativo' },
-      { name: 'Inglés', level: 'B1 (Cibertec)' }
+      { name: 'Inglés', level: 'Básico' }
     ];
   }
 
@@ -424,7 +438,7 @@ export class DataService {
         company: 'Manufacturas San Isidro S.A.C.',
         position: 'Analista de Datos Junior',
         startDate: '2026-08',
-        description: 'Dashboards interactivos en Power BI conectados a SQL Server, con análisis de valor por minuto y KPIs operativos para decisiones en tiempo real. Modelos de proyección de ventas en Python (pandas, scikit-learn) con pronósticos semanales para la planificación comercial y operativa. Consultas SQL avanzadas (CTEs, funciones de ventana, joins complejos) para reportes de producción. Reportes periódicos de proyección de valor minuto para identificar cuellos de botella. Documentación de pipelines y notebooks en Jupyter para garantizar reproducibilidad.',
+        description: 'Pipelines ETL en Python orquestados con Prefect que extraen datos de archivos TXT y APIs y los cargan en SQL Server con cargas diarias programadas, eliminando procesos manuales; alertas automáticas cuando un flujo falla; ETL y entorno de Jupyter contenerizados con Docker. Dashboards interactivos en Power BI conectados a SQL Server, con análisis de valor por minuto y KPIs operativos para decisiones en tiempo real. Modelos de proyección de ventas en Python (pandas, scikit-learn) con pronósticos semanales para la planificación comercial y operativa. Consultas SQL avanzadas (CTEs, funciones de ventana, joins complejos) para reportes de producción. Reportes periódicos de proyección de valor minuto para identificar cuellos de botella.',
         current: true
       },
       {
@@ -442,7 +456,7 @@ export class DataService {
         position: 'Prácticas Profesionales',
         startDate: '2024-08',
         endDate: '2025-02',
-        description: 'Configuración y administración de bases de datos para aplicaciones web, mejorando 25% la disponibilidad de la información. Medidas de seguridad que redujeron vulnerabilidades en 30%. Buenas prácticas de desarrollo con 20% de mejora en estabilidad y escalabilidad de sistemas internos.',
+        description: 'Configuración y administración de bases de datos (SQL Server, MySQL) para aplicaciones web, mejorando 25% la disponibilidad de la información. Medidas de seguridad que redujeron vulnerabilidades en 30%. Buenas prácticas de desarrollo con 20% de mejora en estabilidad y escalabilidad de sistemas internos.',
         current: false
       },
       {

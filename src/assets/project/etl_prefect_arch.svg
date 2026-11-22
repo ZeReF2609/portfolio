@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#172036"/></linearGradient>
+  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+  <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#f43f5e"/></marker>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#g)" opacity=".6"/>
+<text x="60" y="78" font-size="40" font-weight="800" fill="#f8fafc">Pipeline ETL con Prefect y Docker</text>
+<text x="60" y="114" font-size="22" fill="#94a3b8">Arquitectura · Cargas diarias automatizadas</text>
+<!-- contenedor Docker -->
+<rect x="360" y="170" width="420" height="440" rx="22" fill="#0f172a" fill-opacity=".55" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="10 8"/>
+<rect x="380" y="156" width="110" height="30" rx="15" fill="#0b1220" stroke="#38bdf8"/><text x="435" y="178" text-anchor="middle" font-size="18" font-weight="700" fill="#38bdf8">Docker</text>
+<!-- flechas -->
+<line x1="290" y1="260" x2="395" y2="300" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<line x1="290" y1="485" x2="395" y2="345" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<line x1="750" y1="290" x2="855" y2="240" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/><rect x="752" y="232" width="86" height="30" rx="15" fill="#0f172a" stroke="#334155"/><text x="795" y="254" text-anchor="middle" font-size="18" fill="#cbd5e1">carga</text>
+<line x1="1010" y1="295" x2="1010" y2="355" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<line x1="750" y1="350" x2="855" y2="520" stroke="#f43f5e" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#r)"/><rect x="752" y="420" width="102" height="30" rx="15" fill="#0f172a" stroke="#7f1d1d"/><text x="803" y="442" text-anchor="middle" font-size="18" fill="#fda4af">si falla</text>
+<line x1="575" y1="380" x2="575" y2="440" stroke="#94a3b8" stroke-width="3" stroke-dasharray="6 6"/>
+<!-- fuentes -->
+<rect x="60" y="205" width="230" height="110" rx="18" fill="#1e293b" stroke="#06b6d4" stroke-width="3"/><rect x="60" y="205" width="10" height="110" rx="5" fill="#06b6d4"/><text x="180" y="254" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Archivos TXT</text><text x="180" y="286" text-anchor="middle" font-size="18" fill="#94a3b8">archivos planos</text>
+<rect x="60" y="430" width="230" height="110" rx="18" fill="#1e293b" stroke="#06b6d4" stroke-width="3"/><rect x="60" y="430" width="10" height="110" rx="5" fill="#06b6d4"/><text x="180" y="479" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">APIs</text><text x="180" y="511" text-anchor="middle" font-size="18" fill="#94a3b8">servicios web</text>
+<!-- dentro de Docker -->
+<rect x="400" y="240" width="350" height="140" rx="18" fill="#1e293b" stroke="#3b82f6" stroke-width="3"/><rect x="400" y="240" width="10" height="140" rx="5" fill="#3b82f6"/><text x="580" y="292" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Flujo Prefect</text><text x="580" y="324" text-anchor="middle" font-size="18" fill="#94a3b8">ETL en Python</text><text x="580" y="352" text-anchor="middle" font-size="18" fill="#94a3b8">extraer · transformar · cargar</text>
+<rect x="400" y="440" width="350" height="110" rx="18" fill="#1e293b" stroke="#a855f7" stroke-width="3"/><rect x="400" y="440" width="10" height="110" rx="5" fill="#a855f7"/><text x="580" y="489" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Jupyter</text><text x="580" y="521" text-anchor="middle" font-size="18" fill="#94a3b8">exploración y validación</text>
+<!-- destinos -->
+<rect x="860" y="185" width="300" height="110" rx="18" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/><rect x="860" y="185" width="10" height="110" rx="5" fill="#f59e0b"/><text x="1015" y="234" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">SQL Server</text><text x="1015" y="266" text-anchor="middle" font-size="18" fill="#94a3b8">carga diaria programada</text>
+<rect x="860" y="360" width="300" height="110" rx="18" fill="#1e293b" stroke="#22c55e" stroke-width="3"/><rect x="860" y="360" width="10" height="110" rx="5" fill="#22c55e"/><text x="1015" y="409" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Power BI</text><text x="1015" y="441" text-anchor="middle" font-size="18" fill="#94a3b8">dashboards y KPIs</text>
+<rect x="860" y="500" width="300" height="100" rx="18" fill="#1e293b" stroke="#f43f5e" stroke-width="3"/><rect x="860" y="500" width="10" height="100" rx="5" fill="#f43f5e"/><text x="1015" y="545" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Alertas</text><text x="1015" y="577" text-anchor="middle" font-size="18" fill="#94a3b8">aviso de fallo en el flujo</text>
+</svg>
