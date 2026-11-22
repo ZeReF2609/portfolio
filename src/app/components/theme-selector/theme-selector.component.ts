@@ -19,6 +19,7 @@ export class ThemeSelectorComponent {
   // Paleta de temas con etiquetas y colores consistentes
   // label = clave de traducción
   colorThemes = [
+    { name: 'petrol', label: 'color.petrol', color: '#136e76' },
     { name: 'blue', label: 'color.blue', color: '#3b82f6' },
     { name: 'green', label: 'color.green', color: '#22c55e' },
     { name: 'gray', label: 'color.gray', color: '#6b7280' },
@@ -106,7 +107,7 @@ export class ThemeSelectorComponent {
   }
 
   resetAll(): void {
-    this.themeService.setColorTheme('blue');
+    this.themeService.setColorTheme('petrol');
     this.themeService.setThemeMode('light');
     this.carouselService.resetToDefaults();
   }

@@ -2,8 +2,8 @@
 // Keyed by id; proper nouns, company names and technology names stay as-is.
 
 export const USER_EN = {
-  profession: 'Junior Data Analyst · Data Scientist',
-  description: 'Data Scientist with 2+ years of experience in software development and data analysis in the manufacturing sector. I work with Python (pandas, scikit-learn), SQL Server and Power BI to build sales forecasts, KPI dashboards and automated ETL pipelines with Prefect and Docker.',
+  profession: 'Junior Data Analyst · AI Administrator',
+  description: 'Data Scientist with 2+ years of experience in software development and data analysis in the manufacturing sector. I work with Python (pandas, scikit-learn), SQL Server and Power BI to build sales forecasts, KPI dashboards and automated ETL pipelines with Prefect and Docker. I also administer the company\'s AI tools.',
   location: 'Lima, Peru'
 };
 
@@ -14,6 +14,10 @@ export const PROJECTS_EN: Record<number, {
   description: string;
   caseStudy?: { problem: string; data: string; analysis: string; result: string };
 }> = {
+  16: {
+    title: 'Corporate RAG assistant with GPTs',
+    description: 'AI assistant that answers natural-language questions about internal documents and company data. It uses ChatGPT Enterprise GPTs and a vector database to retrieve the relevant context before answering. In progress. Company project (private code).'
+  },
   15: {
     title: 'ETL Pipeline with Prefect and Docker',
     description: 'Python ETL pipelines orchestrated with Prefect that extract data from TXT files and APIs and load it into SQL Server through scheduled daily loads. Automatic alerts when a flow fails and a Docker-containerized environment (ETL and Jupyter). Feeds the team\'s Power BI dashboards. Company project (private code).',
@@ -108,8 +112,8 @@ export const PROJECTS_EN: Record<number, {
 
 export const EXPERIENCE_EN: Record<number, { position: string; description: string }> = {
   4: {
-    position: 'Junior Data Analyst',
-    description: 'Python ETL pipelines orchestrated with Prefect that extract data from TXT files and APIs and load it into SQL Server through scheduled daily loads, eliminating manual processes; automatic alerts when a flow fails; ETL and Jupyter environment containerized with Docker. Interactive Power BI dashboards connected to SQL Server, with value-per-minute analysis and operational KPIs for real-time decision-making. Sales forecasting models in Python (pandas, scikit-learn) with weekly forecasts for commercial and operational planning. Advanced SQL queries (CTEs, window functions, complex joins) for production reporting. Periodic value-per-minute projection reports to identify bottlenecks.'
+    position: 'Junior Data Analyst · AI Administrator',
+    description: 'Administration of the company\'s AI tools, including ChatGPT Enterprise, and ongoing development of a RAG assistant with GPTs and a vector database that answers questions about internal documents and company data. Python ETL pipelines orchestrated with Prefect that extract data from TXT files and APIs and load it into SQL Server through scheduled daily loads, eliminating manual processes; automatic alerts when a flow fails; ETL and Jupyter environment containerized with Docker. Interactive Power BI dashboards connected to SQL Server, with value-per-minute analysis and operational KPIs for real-time decision-making. Sales forecasting models in Python (pandas, scikit-learn) with weekly forecasts for commercial and operational planning. Advanced SQL queries (CTEs, window functions, complex joins) for production reporting. Periodic value-per-minute projection reports to identify bottlenecks.'
   },
   1: {
     position: 'Full Stack Developer',
@@ -130,6 +134,7 @@ export const SKILL_CATEGORIES_EN: Record<string, string> = {
   'Bases de Datos & SQL': 'Databases & SQL',
   'Visualización & BI': 'Visualization & BI',
   'Desarrollo de Software': 'Software Development',
+  'IA Generativa': 'Generative AI',
   'Ingeniería de Datos': 'Data Engineering',
   'DevOps & Herramientas': 'DevOps & Tools',
   'Industrial & Metodologías': 'Industrial & Methodologies'
@@ -140,6 +145,9 @@ export const SKILLS_EN: Record<string, string> = {
   'Modelado de datos': 'Data modeling',
   'Excel avanzado': 'Advanced Excel',
   'ETL con Python': 'Python ETL',
+  'GPTs personalizados': 'Custom GPTs',
+  'Bases vectoriales': 'Vector databases',
+  'Base vectorial': 'Vector database',
   'Integración de APIs': 'API integration',
   'Lectura de PLC': 'PLC data acquisition',
   'Monitoreo eléctrico': 'Electrical monitoring',

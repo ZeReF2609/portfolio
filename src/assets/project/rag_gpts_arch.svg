@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#172036"/></linearGradient>
+  <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/></pattern>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94a3b8"/></marker>
+</defs>
+<rect width="1280" height="720" fill="url(#bg)"/><rect width="1280" height="720" fill="url(#g)" opacity=".6"/>
+<text x="60" y="78" font-size="40" font-weight="800" fill="#f8fafc">Asistente RAG con GPTs</text>
+<text x="60" y="114" font-size="22" fill="#94a3b8">Arquitectura · Preguntas sobre documentos y datos de la empresa</text>
+<rect x="1056" y="52" width="164" height="38" rx="19" fill="#422006" stroke="#f59e0b" stroke-width="2"/><text x="1138" y="78" text-anchor="middle" font-size="19" font-weight="700" fill="#fcd34d">En desarrollo</text>
+<!-- flechas -->
+<line x1="290" y1="245" x2="420" y2="330" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<line x1="290" y1="475" x2="420" y2="380" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/>
+<rect x="296" y="263" width="104" height="30" rx="15" fill="#0f172a" stroke="#334155"/><text x="348" y="285" text-anchor="middle" font-size="18" fill="#cbd5e1">indexar</text>
+<line x1="680" y1="355" x2="815" y2="355" stroke="#94a3b8" stroke-width="3" marker-end="url(#a)"/><rect x="694" y="318" width="108" height="30" rx="15" fill="#0f172a" stroke="#334155"/><text x="748" y="340" text-anchor="middle" font-size="18" fill="#cbd5e1">contexto</text>
+<line x1="975" y1="520" x2="975" y2="425" stroke="#94a3b8" stroke-width="3" marker-start="url(#a)" marker-end="url(#a)"/><rect x="990" y="458" width="196" height="30" rx="15" fill="#0f172a" stroke="#334155"/><text x="1088" y="480" text-anchor="middle" font-size="18" fill="#cbd5e1">pregunta / respuesta</text>
+<!-- fuentes -->
+<rect x="60" y="190" width="230" height="110" rx="18" fill="#1e293b" stroke="#06b6d4" stroke-width="3"/><rect x="60" y="190" width="10" height="110" rx="5" fill="#06b6d4"/><text x="180" y="239" text-anchor="middle" font-size="24" font-weight="700" fill="#f8fafc">Documentos</text><text x="180" y="271" text-anchor="middle" font-size="18" fill="#94a3b8">internos</text>
+<rect x="60" y="420" width="230" height="110" rx="18" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/><rect x="60" y="420" width="10" height="110" rx="5" fill="#f59e0b"/><text x="180" y="469" text-anchor="middle" font-size="24" font-weight="700" fill="#f8fafc">SQL Server</text><text x="180" y="501" text-anchor="middle" font-size="18" fill="#94a3b8">datos de la empresa</text>
+<!-- base vectorial -->
+<rect x="420" y="300" width="260" height="110" rx="18" fill="#1e293b" stroke="#a855f7" stroke-width="3"/><rect x="420" y="300" width="10" height="110" rx="5" fill="#a855f7"/><text x="555" y="349" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Base vectorial</text><text x="555" y="381" text-anchor="middle" font-size="18" fill="#94a3b8">búsqueda por significado</text>
+<!-- GPT -->
+<rect x="820" y="295" width="310" height="130" rx="18" fill="#1e293b" stroke="#3b82f6" stroke-width="3"/><rect x="820" y="295" width="10" height="130" rx="5" fill="#3b82f6"/><text x="975" y="346" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">GPT</text><text x="975" y="378" text-anchor="middle" font-size="18" fill="#94a3b8">ChatGPT Enterprise</text><text x="975" y="404" text-anchor="middle" font-size="18" fill="#94a3b8">responde con el contexto</text>
+<!-- usuarios -->
+<rect x="840" y="525" width="270" height="100" rx="18" fill="#1e293b" stroke="#22c55e" stroke-width="3"/><rect x="840" y="525" width="10" height="100" rx="5" fill="#22c55e"/><text x="975" y="570" text-anchor="middle" font-size="26" font-weight="700" fill="#f8fafc">Colaboradores</text><text x="975" y="602" text-anchor="middle" font-size="18" fill="#94a3b8">lenguaje natural</text>
+</svg>

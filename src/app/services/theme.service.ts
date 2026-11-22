@@ -2,7 +2,7 @@ import { Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 
 export type ThemeMode = 'light' | 'dark';
-export type ColorTheme = 'blue' | 'green' | 'gray' | 'beige' | 'red' | 'purple' | 'orange' | 'yellow' | 'white' | 'pink';
+export type ColorTheme = 'petrol' | 'blue' | 'green' | 'gray' | 'beige' | 'red' | 'purple' | 'orange' | 'yellow' | 'white' | 'pink';
 export type ThemeEffect = 'none' | 'glassmorphism' | 'dark-neon';
 
 @Injectable({
@@ -10,7 +10,7 @@ export type ThemeEffect = 'none' | 'glassmorphism' | 'dark-neon';
 })
 export class ThemeService {
   private themeModeSubject = new BehaviorSubject<ThemeMode>('light');
-  private colorThemeSubject = new BehaviorSubject<ColorTheme>('blue');
+  private colorThemeSubject = new BehaviorSubject<ColorTheme>('petrol');
   private effectSubject = new BehaviorSubject<ThemeEffect>('none');
   
   public themeMode$ = this.themeModeSubject.asObservable();
@@ -26,9 +26,9 @@ export class ThemeService {
     const savedColorTheme = localStorage.getItem('colorTheme') as ColorTheme | null;
     const savedEffect = localStorage.getItem('themeEffect') as ThemeEffect | null;
     
-    if (savedThemeMode) {
-      this.setThemeMode(savedThemeMode);
-    }
+    // Sin preferencia guardada se respeta el modo del sistema
+    const prefersDark = typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches;
+    this.themeModeSubject.next(savedThemeMode ?? (prefersDark ? 'dark' : 'light'));
     
     if (savedColorTheme) {
       this.setColorTheme(savedColorTheme);
@@ -37,6 +37,7 @@ export class ThemeService {
     if (savedEffect) {
       this.setEffect(savedEffect);
     }
+    this.applyTheme();
   }
 
   public setThemeMode(mode: ThemeMode): void {

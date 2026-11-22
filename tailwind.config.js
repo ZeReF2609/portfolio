@@ -7,6 +7,10 @@ module.exports = {
   theme: {
     extend: {
       colors: {
+        gray: {
+          50: '#F4F6F5', 100: '#EAEFED', 200: '#D8E0DD', 300: '#B9C4C0', 400: '#8E9C98',
+          500: '#66746F', 600: '#4C5955', 700: '#36423F', 800: '#1B262A', 900: '#111A1D', 950: '#0B1214',
+        },
         primary: {
           50: 'var(--color-primary-50)',
           100: 'var(--color-primary-100)',
@@ -21,8 +25,8 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', 'sans-serif'],
-        display: ['Poppins', 'Inter', 'system-ui', 'sans-serif'],
+        sans: ['"Instrument Sans"', 'system-ui', 'sans-serif'],
+        display: ['"Bricolage Grotesque Variable"', '"Instrument Sans"', 'system-ui', 'sans-serif'],
       },
       animation: {
         'fade-in': 'fadeIn 0.5s ease-in',

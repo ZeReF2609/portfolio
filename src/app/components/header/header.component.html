@@ -1,33 +1,27 @@
-<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300
-          shadow-sm backdrop-blur-sm
-          bg-white dark:bg-gray-900" [ngClass]="{
-    'md:shadow-none md:backdrop-blur-none': !isScrolled,
-    'md:bg-transparent md:shadow-none md:backdrop-blur-none': !isScrolled && currentThemeMode === 'light',
-    'md:bg-transparent md:shadow-none md:backdrop-blur-none dark:md:bg-transparent': !isScrolled && currentThemeMode === 'dark',
+<header class="fixed top-0 left-0 right-0 z-50 border-b bg-gray-50/85 dark:bg-gray-900/85 backdrop-blur-md transition-colors duration-300"
+  [class.border-transparent]="!isScrolled"
+  [class.border-gray-200]="isScrolled"
+  [class.dark:border-gray-800]="isScrolled">
 
-    'md:bg-white md:shadow-lg md:bg-opacity-95 md:backdrop-blur-sm': isScrolled && currentThemeMode === 'light',
-    'md:bg-gray-900 md:shadow-lg md:bg-opacity-95 md:backdrop-blur-sm': isScrolled && currentThemeMode === 'dark'
-  }">
-
-  <nav class="container mx-auto px-4 py-4">
+  <nav class="wrap py-3" aria-label="Principal">
     <div class="flex items-center justify-between">
       <!-- Logo -->
-      <div class="text-2xl font-display font-bold cursor-pointer" (click)="scrollToSection('hero')">
-        <span class="text-gradient"> WR </span>
-      </div>
+      <a href="#hero" (click)="scrollToSection('hero'); $event.preventDefault()" class="font-display text-xl font-semibold tracking-tight text-gray-900 dark:text-white">
+        Wilder Rojas
+      </a>
 
       <!-- Desktop Menu -->
-      <ul class="hidden lg:flex items-center space-x-6 xl:space-x-8">
+      <ul class="hidden lg:flex items-center gap-6 xl:gap-7">
         <li *ngFor="let item of menuItems">
-          <a (click)="scrollToSection(item.anchor)"
-            class="text-gray-700 dark:text-gray-300 hover:text-primary-600 dark:hover:text-primary-400 font-medium cursor-pointer transition-colors duration-300">
+          <a [attr.href]="'#' + item.anchor" (click)="scrollToSection(item.anchor); $event.preventDefault()"
+            class="text-[0.95rem] text-gray-700 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white font-medium transition-colors">
             {{ item.label | t }}
           </a>
         </li>
       </ul>
 
       <!-- Theme Controls, Carousel Selector, CV Button & Mobile Menu -->
-      <div class="flex items-center space-x-4">
+      <div class="flex items-center gap-1">
         <!-- Owner mode toggle (visible to you) -->
         <!-- <div class="flex items-center">
           <button (click)="toggleOwnerMode()"
@@ -42,7 +36,7 @@
         <!-- Carousel Mode Selector -->
         <div class="relative hidden md:block">
           <button (click)="toggleCarouselMenu()"
-            class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300"
+            class="p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300"
             [attr.aria-label]="'header.carouselSelector' | t">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -106,7 +100,7 @@
         <div class="relative">
           <!-- Botón para abrir el menú -->
           <button (click)="toggleThemeMenu()"
-            class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300"
+            class="p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300"
             [attr.aria-label]="'header.colorThemeSelector' | t">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
               <path fill-rule="evenodd"
@@ -140,7 +134,7 @@
 
         <!-- Guided Tour (reinicia el tour) -->
         <button (click)="startTour()" type="button"
-          class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300"
+          class="p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300"
           [attr.aria-label]="'tour.start' | t"
           [attr.title]="'tour.start' | t">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -151,7 +145,7 @@
 
         <!-- Language Toggle (ES/EN) -->
         <button (click)="toggleLanguage()" type="button" data-tour="lang"
-          class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300 text-sm font-bold leading-5 min-w-[2.25rem]"
+          class="p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300 text-sm font-bold leading-5 min-w-[2.25rem]"
           [attr.aria-label]="'header.switchLang' | t"
           [attr.title]="'header.switchLang' | t">
           {{ 'header.switchLangLabel' | t }}
@@ -159,7 +153,7 @@
 
         <!-- Dark Mode Toggle -->
         <button (click)="toggleThemeMode()"
-          class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300"
+          class="p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300"
           [attr.aria-label]="'header.darkMode' | t">
           <svg *ngIf="currentThemeMode === 'light'" class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
             <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z" />
@@ -173,7 +167,7 @@
 
         <!-- Mobile Menu Button -->
         <button (click)="toggleMobileMenu()"
-          class="lg:hidden p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-300"
+          class="lg:hidden p-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-200/70 dark:hover:bg-gray-800 transition-colors duration-300"
           [attr.aria-label]="'header.mobileMenu' | t">
           <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path *ngIf="!isMobileMenuOpen" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -189,7 +183,7 @@
     <div *ngIf="isMobileMenuOpen" class="lg:hidden mt-4 pb-4 animate-slide-down">
       <ul class="space-y-2">
         <li *ngFor="let item of menuItems">
-          <a (click)="scrollToSection(item.anchor)"
+          <a [attr.href]="'#' + item.anchor" (click)="scrollToSection(item.anchor); $event.preventDefault()"
             class="block px-4 py-2 rounded-lg text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 font-medium cursor-pointer transition-colors duration-300">
             {{ item.label | t }}
           </a>

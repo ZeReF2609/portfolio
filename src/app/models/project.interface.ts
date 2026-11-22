@@ -7,6 +7,7 @@ export interface Project {
   demoUrl?: string;
   githubUrl?: string;
   category: string;
+  status?: 'in-progress'; // proyecto aún en construcción
   caseStudy?: ProjectCaseStudy; // Problema → Datos → Análisis → Resultado
 }
 

@@ -27,8 +27,8 @@ export class DataService {
   getUserData(): User {
     const user: User = {
       name: 'Wilder Rojas',
-      profession: 'Analista de Datos Junior · Científico de Datos',
-      description: 'Científico de Datos con más de 2 años de experiencia en desarrollo de software y análisis de datos en el sector manufacturero. Trabajo con Python (pandas, scikit-learn), SQL Server y Power BI para construir proyecciones de ventas, dashboards de KPIs y pipelines ETL automatizados con Prefect y Docker.',
+      profession: 'Analista de Datos Junior · Administrador de IA',
+      description: 'Científico de Datos con más de 2 años de experiencia en desarrollo de software y análisis de datos en el sector manufacturero. Trabajo con Python (pandas, scikit-learn), SQL Server y Power BI para construir proyecciones de ventas, dashboards de KPIs y pipelines ETL automatizados con Prefect y Docker. Además, administro las herramientas de IA de la empresa.',
       email: 'wilderrojasmarin@gmail.com',
       location: 'Lima, Perú',
       profileImage: 'assets/images/profile.webp',
@@ -43,6 +43,15 @@ export class DataService {
 
   getProjects(): Project[] {
     const projects: Project[] = [
+      {
+        id: 16,
+        title: 'Asistente RAG corporativo con GPTs',
+        description: 'Asistente de IA que responde preguntas en lenguaje natural sobre documentos internos y datos de la empresa. Usa GPTs de ChatGPT Enterprise y una base vectorial para recuperar el contexto relevante antes de responder. En desarrollo. Proyecto de empresa (código privado).',
+        image: 'assets/project/rag_gpts_arch.svg',
+        technologies: ['ChatGPT Enterprise', 'GPTs', 'RAG', 'Vector DB', 'SQL Server'],
+        category: 'Data',
+        status: 'in-progress'
+      },
       {
         id: 15,
         title: 'Pipeline ETL con Prefect y Docker',
@@ -401,6 +410,7 @@ export class DataService {
       group('Bases de Datos & SQL', ['SQL Server', 'SQL avanzado (CTEs, ventanas)', 'MySQL', 'MongoDB']),
       group('Visualización & BI', ['Power BI', 'DAX', 'Modelado de datos', 'Excel avanzado']),
       group('Desarrollo de Software', ['Java', 'C# / .NET', 'TypeScript', 'Angular', 'Flutter / Dart', 'FastAPI']),
+      group('IA Generativa', ['ChatGPT Enterprise', 'GPTs personalizados', 'RAG', 'Bases vectoriales']),
       group('Ingeniería de Datos', ['ETL con Python', 'Prefect', 'Integración de APIs']),
       group('DevOps & Herramientas', ['Docker', 'Git', 'GitHub', 'GitLab', 'VS Code', 'Visual Studio']),
       group('Industrial & Metodologías', ['Lectura de PLC', 'Monitoreo eléctrico', 'Automatización', 'Scrum', 'Kanban', 'PMBOK'])
@@ -436,9 +446,9 @@ export class DataService {
       {
         id: 4,
         company: 'Manufacturas San Isidro S.A.C.',
-        position: 'Analista de Datos Junior',
+        position: 'Analista de Datos Junior · Administrador de IA',
         startDate: '2026-08',
-        description: 'Pipelines ETL en Python orquestados con Prefect que extraen datos de archivos TXT y APIs y los cargan en SQL Server con cargas diarias programadas, eliminando procesos manuales; alertas automáticas cuando un flujo falla; ETL y entorno de Jupyter contenerizados con Docker. Dashboards interactivos en Power BI conectados a SQL Server, con análisis de valor por minuto y KPIs operativos para decisiones en tiempo real. Modelos de proyección de ventas en Python (pandas, scikit-learn) con pronósticos semanales para la planificación comercial y operativa. Consultas SQL avanzadas (CTEs, funciones de ventana, joins complejos) para reportes de producción. Reportes periódicos de proyección de valor minuto para identificar cuellos de botella.',
+        description: 'Administración de las herramientas de IA de la empresa, incluido ChatGPT Enterprise, y desarrollo en curso de un asistente RAG con GPTs y una base vectorial que responde preguntas sobre documentos internos y datos de la empresa. Pipelines ETL en Python orquestados con Prefect que extraen datos de archivos TXT y APIs y los cargan en SQL Server con cargas diarias programadas, eliminando procesos manuales; alertas automáticas cuando un flujo falla; ETL y entorno de Jupyter contenerizados con Docker. Dashboards interactivos en Power BI conectados a SQL Server, con análisis de valor por minuto y KPIs operativos para decisiones en tiempo real. Modelos de proyección de ventas en Python (pandas, scikit-learn) con pronósticos semanales para la planificación comercial y operativa. Consultas SQL avanzadas (CTEs, funciones de ventana, joins complejos) para reportes de producción. Reportes periódicos de proyección de valor minuto para identificar cuellos de botella.',
         current: true
       },
       {

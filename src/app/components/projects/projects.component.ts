@@ -2,12 +2,11 @@ import { Component, HostListener, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { DataService } from '../../services/data.service';
 import { Project } from '../../models/project.interface';
-import { ScrollAnimationDirective } from '../../directives/scroll-animation.directive';
 import { TranslatePipe } from '../../i18n/translate.pipe';
 
 @Component({
     selector: 'app-projects',
-    imports: [CommonModule, ScrollAnimationDirective, TranslatePipe],
+    imports: [CommonModule, TranslatePipe],
     templateUrl: './projects.component.html',
     styleUrls: ['./projects.component.css']
 })
@@ -57,6 +56,11 @@ export class ProjectsComponent implements OnInit {
   clearTech(): void {
     this.selectedTech = null;
     this.applyFilters();
+  }
+
+  // El destacado solo tiene sentido en la vista completa, sin filtros
+  get isFeaturedView(): boolean {
+    return this.selectedCategory === 'all' && !this.selectedTech;
   }
 
   private applyFilters(): void {

@@ -58,6 +58,7 @@ export const ES: Record<string, string> = {
   'carouselFull.masonry.desc': 'Disposición dinámica tipo Pinterest',
 
   // Colores de tema
+  'color.petrol': 'Petróleo',
   'color.blue': 'Azul',
   'color.green': 'Verde',
   'color.gray': 'Gris',
@@ -73,8 +74,8 @@ export const ES: Record<string, string> = {
   'hero.welcome': 'Bienvenido a mi portafolio',
   'hero.available': 'Disponible para nuevas oportunidades',
   'hero.greeting': 'Hola, soy',
-  'hero.contactMe': 'Contáctame',
-  'hero.viewProjects': 'Ver Proyectos',
+  'hero.contactMe': 'Escribirme',
+  'hero.viewProjects': 'Ver proyectos',
   'hero.viewCv': 'Ver CV',
   'hero.copy': 'Copiar',
   'hero.copied': '¡Copiado!',
@@ -85,12 +86,32 @@ export const ES: Record<string, string> = {
   'hero.typing.3': 'Python & Machine Learning',
   'hero.typing.4': 'Full Stack Developer',
   'hero.profileAlt': 'Foto de perfil',
+  'hero.role': 'Analista de Datos y Administrador de IA',
+  'hero.at': 'en Manufacturas San Isidro, Lima',
+  'hero.lede': 'Llevo los datos de la planta desde archivos y APIs hasta SQL Server con pipelines automatizados, y los convierto en dashboards y proyecciones. Ahora estoy armando un asistente RAG para que el equipo consulte documentos y datos en lenguaje natural.',
+  'hero.downloadCv': 'Descargar CV',
+  'hero.flowTitle': 'Lo que construyo, de punta a punta',
+  'hero.flow.0.t': 'Fuentes',
+  'hero.flow.0.d': 'Archivos TXT y APIs',
+  'hero.flow.1.t': 'ETL',
+  'hero.flow.1.d': 'Python con Prefect, en Docker',
+  'hero.flow.2.t': 'Almacén',
+  'hero.flow.2.d': 'SQL Server con cargas diarias',
+  'hero.flow.3.t': 'Análisis',
+  'hero.flow.3.d': 'Power BI, pandas y scikit-learn',
+  'hero.flow.4.t': 'IA',
+  'hero.flow.4.d': 'RAG con GPTs y base vectorial',
+  'common.inProgress': 'En desarrollo',
+  'about.factExperience': 'Experiencia',
+  'about.factYears': 'Más de {n} años',
+  'about.factProjects': 'Proyectos',
+  'about.factCerts': 'Certificaciones',
 
   // Sobre mí
-  'about.title': 'Sobre Mí',
-  'about.subtitle': 'Conoce más sobre mi trayectoria y experiencia',
-  'about.headline': 'Transformo datos en valor medible',
-  'about.story': 'Empecé como desarrollador full stack en el sector industrial, integrando lecturas de PLC con APIs y dashboards. Esa experiencia me llevó a los datos: hoy construyo dashboards en Power BI, modelos de proyección en Python y consultas SQL avanzadas que ayudan a operaciones a detectar cuellos de botella y tomar mejores decisiones.',
+  'about.title': 'Sobre mí',
+  'about.subtitle': 'Empecé programando para la planta y hoy trabajo con sus datos.',
+  'about.headline': 'Del dato de planta a la decisión',
+  'about.story': 'Empecé como desarrollador full stack en el sector industrial, integrando lecturas de PLC con APIs y dashboards. Esa experiencia me llevó a los datos: hoy automatizo cargas con Prefect, construyo dashboards en Power BI y modelos de proyección en Python. Además administro las herramientas de IA de la empresa y estoy desarrollando un asistente RAG con GPTs.',
   'about.email': 'Email',
   'about.location': 'Ubicación',
   'about.interests': 'Intereses',
@@ -101,11 +122,11 @@ export const ES: Record<string, string> = {
   'about.interest.2': 'Business Intelligence',
   'about.interest.3': 'Modelos Predictivos',
   'about.interest.4': 'Industria 4.0',
-  'about.interest.5': 'Desarrollo Full Stack',
+  'about.interest.5': 'IA generativa',
 
   // Habilidades
   'skills.title': 'Habilidades',
-  'skills.subtitle': 'Herramientas que uso en mi trabajo diario y en mis proyectos',
+  'skills.subtitle': 'Lo que uso en el trabajo y en mis proyectos, agrupado por área.',
   'skills.stat.years': 'Años de experiencia',
   'skills.stat.projects': 'Proyectos',
   'skills.stat.certifications': 'Certificaciones',
@@ -113,7 +134,7 @@ export const ES: Record<string, string> = {
 
   // Proyectos
   'projects.title': 'Proyectos',
-  'projects.subtitle': 'Algunos de mis trabajos más recientes',
+  'projects.subtitle': 'Proyectos de empresa y personales. Los de empresa tienen el código privado.',
   'projects.all': 'Todos',
   'projects.viewDetailsOf': 'Ver detalles de ',
   'projects.viewDetails': 'Ver detalles',
@@ -134,8 +155,8 @@ export const ES: Record<string, string> = {
   'certs.events': 'Eventos y Conferencias',
 
   // Experiencia
-  'experience.title': 'Experiencia Laboral',
-  'experience.subtitle': 'Mi trayectoria profesional',
+  'experience.title': 'Experiencia',
+  'experience.subtitle': 'Toda mi carrera en datos ha sido en la misma empresa, creciendo de prácticas a analista.',
   'experience.present': 'Presente',
   'experience.current': 'Actual',
   'common.monthsShort': 'Ene,Feb,Mar,Abr,May,Jun,Jul,Ago,Sep,Oct,Nov,Dic',
@@ -168,7 +189,7 @@ export const ES: Record<string, string> = {
   'contact.msg.fallback': 'Por favor, intenta nuevamente o envía un email directamente a wilderrojasmarin@gmail.com',
 
   // Footer
-  'footer.tagline': 'Analista de Datos Junior que convierte datos en decisiones, con base sólida en desarrollo de software.',
+  'footer.tagline': 'Analista de Datos y Administrador de IA. Convierto datos de planta en decisiones.',
   'footer.quickLinks': 'Enlaces Rápidos',
   'footer.contact': 'Contacto',
   'footer.rights': 'Todos los derechos reservados.',

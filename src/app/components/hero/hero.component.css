@@ -1,15 +1,71 @@
-.typing-container {
-  font-size: 1.75rem;
-  font-weight: 600;
-  color: var(--color-primary);
-  margin-bottom: 1.5rem;
-  min-height: 2.5rem;
+.hero-name {
+  font-size: clamp(3.25rem, 8.5vw, 6.25rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  font-variation-settings: "wdth" 85;
+}
 
-  @media (max-width: 768px) {
-    font-size: 1.25rem;
-  }
+/* Línea vertical que une las etapas */
+.flow-list {
+  position: relative;
+  display: grid;
+  gap: 1.35rem;
+  padding-left: 2rem;
+}
+.flow-list::before {
+  content: "";
+  position: absolute;
+  left: 0.4375rem;
+  top: 0.55rem;
+  bottom: 2.4rem;
+  width: 2px;
+  background: var(--color-primary-200);
+}
+:host-context(.dark) .flow-list::before { background: var(--color-primary-800); }
 
-  .cursor {
-    animation: blink 1s infinite;
-  }
+/* Un pulso que recorre el flujo una sola vez al cargar */
+.flow-list::after {
+  content: "";
+  position: absolute;
+  left: 0.1875rem;
+  top: 0.3rem;
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  background: var(--color-primary-500);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--color-primary-500) 25%, transparent);
+  opacity: 0;
+  animation: travel 2.6s cubic-bezier(.45,.05,.35,1) .4s 1 forwards;
+}
+@keyframes travel {
+  0%   { top: 0.3rem; opacity: 0; }
+  10%  { opacity: 1; }
+  90%  { opacity: 1; }
+  100% { top: calc(100% - 2.65rem); opacity: 0; }
+}
+
+.flow-step { position: relative; }
+.flow-node {
+  position: absolute;
+  left: -2rem;
+  top: 0.45rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  background: var(--color-primary-600);
+  border: 3px solid #fff;
+  box-shadow: 0 0 0 1px var(--color-primary-600);
+}
+:host-context(.dark) .flow-node { border-color: #1b262a; }
+
+/* Etapa en desarrollo: nodo hueco */
+.flow-step.is-wip .flow-node {
+  background: transparent;
+  border: 2px dashed #d97706;
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flow-list::after { display: none; }
 }

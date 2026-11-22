@@ -1,106 +1,68 @@
-<section id="about" class="py-20 px-4 bg-white dark:bg-gray-800">
-  <div class="container mx-auto max-w-6xl">
-    <!-- Section Header -->
-    <div class="text-center mb-16 animate-on-scroll">
+<section id="about" class="section">
+  <div class="wrap">
+    <header class="section-head">
       <h2 class="section-title">{{ 'about.title' | t }}</h2>
-      <p class="section-subtitle">
-        {{ 'about.subtitle' | t }}
-      </p>
-    </div>
+      <p class="section-subtitle">{{ 'about.subtitle' | t }}</p>
+    </header>
 
-    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-      <!-- Left Column: Image -->
-      <div class="animate-on-scroll">
-        <div class="relative">
-          <div class="absolute inset-0 bg-primary-500 rounded-2xl transform rotate-3"></div>
-          <div class="relative bg-gradient-to-br from-primary-200 to-primary-400 dark:from-primary-800 dark:to-primary-600 rounded-2xl overflow-hidden shadow-2xl">
-            <div class="aspect-square flex items-center justify-center">
-              <img src="assets/images/profile.webp" [alt]="'hero.profileAlt' | t" class="w-full h-full object-cover">
-            </div>
-          </div>
-        </div>
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
+      <!-- Foto -->
+      <div>
+        <img
+          src="assets/images/profile.webp"
+          [alt]="'hero.profileAlt' | t"
+          width="560" height="560"
+          loading="lazy" decoding="async"
+          class="w-full max-w-sm lg:max-w-none aspect-[4/5] object-cover rounded-2xl grayscale-[15%]">
       </div>
 
-      <!-- Right Column: Content -->
-      <div class="space-y-6 animate-on-scroll">
-        <div class="space-y-4">
-          <h3 class="text-3xl font-display font-bold text-gray-900 dark:text-white">
-            {{ 'about.headline' | t }}
-          </h3>
-          <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
-            {{ user?.description }}
-          </p>
-          <p class="text-gray-600 dark:text-gray-300 leading-relaxed">
-            {{ 'about.story' | t }}
-          </p>
-        </div>
+      <!-- Texto -->
+      <div>
+        <h3 class="text-3xl">{{ 'about.headline' | t }}</h3>
+        <p class="mt-5 max-w-[40rem] text-gray-700 dark:text-gray-300">{{ 'about.story' | t }}</p>
 
-        <!-- Personal Info -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
-          <div class="flex items-center space-x-3">
-            <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-lg flex items-center justify-center">
-              <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
-              </svg>
-            </div>
-            <div>
-              <p class="text-sm text-gray-500 dark:text-gray-400">{{ 'about.email' | t }}</p>
-              <p class="font-medium text-gray-900 dark:text-white">{{ user?.email }}</p>
-            </div>
+        <dl class="mt-10 grid grid-cols-3 gap-6 border-y border-gray-200 dark:border-gray-800 py-6">
+          <div>
+            <dt class="text-sm text-gray-500 dark:text-gray-400">{{ 'about.factExperience' | t }}</dt>
+            <dd class="mt-1 font-display text-2xl font-semibold text-gray-900 dark:text-white">{{ ('about.factYears' | t).replace('{n}', '' + stats.years) }}</dd>
           </div>
-
-          <div class="flex items-center space-x-3">
-            <div class="w-12 h-12 bg-primary-100 dark:bg-primary-900 rounded-lg flex items-center justify-center">
-              <svg class="w-6 h-6 text-primary-600 dark:text-primary-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
-              </svg>
-            </div>
-            <div>
-              <p class="text-sm text-gray-500 dark:text-gray-400">{{ 'about.location' | t }}</p>
-              <p class="font-medium text-gray-900 dark:text-white">{{ user?.location }}</p>
-            </div>
+          <div>
+            <dt class="text-sm text-gray-500 dark:text-gray-400">{{ 'about.factProjects' | t }}</dt>
+            <dd class="mt-1 font-display text-2xl font-semibold text-gray-900 dark:text-white">{{ stats.projects }}</dd>
           </div>
-        </div>
+          <div>
+            <dt class="text-sm text-gray-500 dark:text-gray-400">{{ 'about.factCerts' | t }}</dt>
+            <dd class="mt-1 font-display text-2xl font-semibold text-gray-900 dark:text-white">{{ stats.certifications }}</dd>
+          </div>
+        </dl>
 
-        <!-- Interests -->
-        <div class="pt-6">
-          <h4 class="text-xl font-display font-semibold text-gray-900 dark:text-white mb-4">
-            {{ 'about.interests' | t }}
-          </h4>
-          <div class="flex flex-wrap gap-2">
-            <span 
-              *ngFor="let interest of interests"
-              class="px-4 py-2 bg-primary-100 dark:bg-primary-900 text-primary-700 dark:text-primary-300 rounded-full text-sm font-medium">
-              {{ interest | t }}
-            </span>
+        <div class="mt-10 grid gap-10 sm:grid-cols-2">
+          <div>
+            <h4 class="text-lg">{{ 'about.education' | t }}</h4>
+            <ul class="mt-4 space-y-4">
+              <li *ngFor="let edu of education">
+                <p class="font-semibold text-gray-900 dark:text-white">{{ edu.institution }}</p>
+                <p class="text-sm text-gray-600 dark:text-gray-400">{{ edu.degree }}</p>
+                <p class="text-sm text-gray-500 dark:text-gray-500">{{ edu.period }}</p>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="text-lg">{{ 'about.interests' | t }}</h4>
+            <ul class="mt-4 flex flex-wrap gap-2">
+              <li *ngFor="let interest of interests" class="chip">{{ interest | t }}</li>
+            </ul>
+
+            <h4 class="text-lg mt-8">{{ 'about.languages' | t }}</h4>
+            <ul class="mt-3 space-y-1 text-gray-700 dark:text-gray-300">
+              <li *ngFor="let lang of languages"><span class="font-semibold text-gray-900 dark:text-white">{{ lang.name }}</span>: {{ lang.level }}</li>
+            </ul>
           </div>
         </div>
 
-        <!-- Education -->
-        <div class="pt-6">
-          <h4 class="text-xl font-display font-semibold text-gray-900 dark:text-white mb-4">
-            {{ 'about.education' | t }}
-          </h4>
-          <ul class="space-y-3">
-            <li *ngFor="let edu of education" class="border-l-4 border-primary-500 pl-4">
-              <p class="font-semibold text-gray-900 dark:text-white">{{ edu.institution }}</p>
-              <p class="text-sm text-gray-600 dark:text-gray-400">{{ edu.degree }} · {{ edu.period }}</p>
-            </li>
-          </ul>
-        </div>
-
-        <!-- Languages -->
-        <div class="pt-2">
-          <h4 class="text-xl font-display font-semibold text-gray-900 dark:text-white mb-4">
-            {{ 'about.languages' | t }}
-          </h4>
-          <p class="text-gray-600 dark:text-gray-300">
-            <span *ngFor="let lang of languages; let last = last">
-              <strong class="text-gray-900 dark:text-white">{{ lang.name }}</strong> — {{ lang.level }}<span *ngIf="!last"> · </span>
-            </span>
-          </p>
-        </div>
+        <p class="mt-10 text-sm text-gray-600 dark:text-gray-400">
+          {{ 'about.location' | t }}: <span class="text-gray-900 dark:text-white">{{ user?.location }}</span>
+        </p>
       </div>
     </div>
   </div>

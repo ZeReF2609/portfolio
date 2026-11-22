@@ -58,6 +58,7 @@ export const EN: Record<string, string> = {
   'carouselFull.masonry.desc': 'Dynamic Pinterest-style layout',
 
   // Theme colors
+  'color.petrol': 'Petrol',
   'color.blue': 'Blue',
   'color.green': 'Green',
   'color.gray': 'Gray',
@@ -73,8 +74,8 @@ export const EN: Record<string, string> = {
   'hero.welcome': 'Welcome to my portfolio',
   'hero.available': 'Open to new opportunities',
   'hero.greeting': "Hi, I'm",
-  'hero.contactMe': 'Contact me',
-  'hero.viewProjects': 'View Projects',
+  'hero.contactMe': 'Email me',
+  'hero.viewProjects': 'View projects',
   'hero.viewCv': 'View CV',
   'hero.copy': 'Copy',
   'hero.copied': 'Copied!',
@@ -85,12 +86,32 @@ export const EN: Record<string, string> = {
   'hero.typing.3': 'Python & Machine Learning',
   'hero.typing.4': 'Full Stack Developer',
   'hero.profileAlt': 'Profile photo',
+  'hero.role': 'Data Analyst and AI Administrator',
+  'hero.at': 'at Manufacturas San Isidro, Lima',
+  'hero.lede': 'I move plant data from files and APIs into SQL Server with automated pipelines, and turn it into dashboards and forecasts. I am now building a RAG assistant so the team can query documents and data in plain language.',
+  'hero.downloadCv': 'Download CV',
+  'hero.flowTitle': 'What I build, end to end',
+  'hero.flow.0.t': 'Sources',
+  'hero.flow.0.d': 'TXT files and APIs',
+  'hero.flow.1.t': 'ETL',
+  'hero.flow.1.d': 'Python with Prefect, in Docker',
+  'hero.flow.2.t': 'Warehouse',
+  'hero.flow.2.d': 'SQL Server with daily loads',
+  'hero.flow.3.t': 'Analysis',
+  'hero.flow.3.d': 'Power BI, pandas and scikit-learn',
+  'hero.flow.4.t': 'AI',
+  'hero.flow.4.d': 'RAG with GPTs and a vector database',
+  'common.inProgress': 'In progress',
+  'about.factExperience': 'Experience',
+  'about.factYears': '{n}+ years',
+  'about.factProjects': 'Projects',
+  'about.factCerts': 'Certifications',
 
   // About
-  'about.title': 'About Me',
-  'about.subtitle': 'Learn more about my background and experience',
-  'about.headline': 'I turn data into measurable value',
-  'about.story': 'I started out as a full stack developer in the industrial sector, integrating PLC readings with APIs and dashboards. That experience led me to data: today I build Power BI dashboards, forecasting models in Python and advanced SQL queries that help operations teams spot bottlenecks and make better decisions.',
+  'about.title': 'About me',
+  'about.subtitle': 'I started out writing software for the plant; now I work with its data.',
+  'about.headline': 'From shop-floor data to decisions',
+  'about.story': 'I started as a full stack developer in the industrial sector, integrating PLC readings with APIs and dashboards. That experience led me to data: today I automate loads with Prefect and build Power BI dashboards and forecasting models in Python. I also administer the company\'s AI tools and I am developing a RAG assistant with GPTs.',
   'about.email': 'Email',
   'about.location': 'Location',
   'about.interests': 'Interests',
@@ -101,11 +122,11 @@ export const EN: Record<string, string> = {
   'about.interest.2': 'Business Intelligence',
   'about.interest.3': 'Predictive Modeling',
   'about.interest.4': 'Industry 4.0',
-  'about.interest.5': 'Full Stack Development',
+  'about.interest.5': 'Generative AI',
 
   // Skills
   'skills.title': 'Skills',
-  'skills.subtitle': 'Tools I use in my daily work and in my projects',
+  'skills.subtitle': 'What I use at work and in my projects, grouped by area.',
   'skills.stat.years': 'Years of experience',
   'skills.stat.projects': 'Projects',
   'skills.stat.certifications': 'Certifications',
@@ -113,7 +134,7 @@ export const EN: Record<string, string> = {
 
   // Projects
   'projects.title': 'Projects',
-  'projects.subtitle': 'Some of my most recent work',
+  'projects.subtitle': 'Company and personal projects. Company projects keep their code private.',
   'projects.all': 'All',
   'projects.viewDetailsOf': 'View details of ',
   'projects.viewDetails': 'View details',
@@ -134,8 +155,8 @@ export const EN: Record<string, string> = {
   'certs.events': 'Events & Conferences',
 
   // Experience
-  'experience.title': 'Work Experience',
-  'experience.subtitle': 'My professional journey',
+  'experience.title': 'Experience',
+  'experience.subtitle': 'My whole data career has been at the same company, growing from intern to analyst.',
   'experience.present': 'Present',
   'experience.current': 'Current',
   'common.monthsShort': 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec',
@@ -168,7 +189,7 @@ export const EN: Record<string, string> = {
   'contact.msg.fallback': 'Please try again or email me directly at wilderrojasmarin@gmail.com',
 
   // Footer
-  'footer.tagline': 'Junior Data Analyst who turns data into decisions, backed by a solid software development foundation.',
+  'footer.tagline': 'Data Analyst and AI Administrator. I turn plant data into decisions.',
   'footer.quickLinks': 'Quick Links',
   'footer.contact': 'Contact',
   'footer.rights': 'All rights reserved.',
