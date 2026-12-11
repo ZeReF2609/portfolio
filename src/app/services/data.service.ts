@@ -47,7 +47,7 @@ export class DataService {
         id: 17,
         title: 'Studio — Plataforma de aprendizaje interactivo',
         description: 'Plataforma web multiusuario para estudiar con rutas de aprendizaje, cursos, exámenes y retos. Incluye una ruta pública de Ciencia de Datos y Machine Learning con consola de Python en el navegador (NumPy, Pandas, scikit-learn) sin instalar nada. Roles de administrador, tutor y estudiante con Supabase Auth y Row Level Security, notificaciones en tiempo real, certificados en PDF y app móvil instalable (PWA).',
-        image: 'assets/project/studio_arch.svg',
+        image: 'assets/project/studio.webp',
         technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Pyodide', 'Vercel'],
         demoUrl: 'https://studio-aula.vercel.app',
         category: 'Web',
