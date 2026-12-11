@@ -44,6 +44,21 @@ export class DataService {
   getProjects(): Project[] {
     const projects: Project[] = [
       {
+        id: 17,
+        title: 'Studio — Plataforma de aprendizaje interactivo',
+        description: 'Plataforma web multiusuario para estudiar con rutas de aprendizaje, cursos, exámenes y retos. Incluye una ruta pública de Ciencia de Datos y Machine Learning con consola de Python en el navegador (NumPy, Pandas, scikit-learn) sin instalar nada. Roles de administrador, tutor y estudiante con Supabase Auth y Row Level Security, notificaciones en tiempo real, certificados en PDF y app móvil instalable (PWA).',
+        image: 'assets/project/studio_arch.svg',
+        technologies: ['Next.js 15', 'React 19', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Pyodide', 'Vercel'],
+        demoUrl: 'https://studio-aula.vercel.app',
+        category: 'Web',
+        caseStudy: {
+          problem: 'Estudiar ciencia de datos y otras materias requería saltar entre PDFs, videos y herramientas que hay que instalar, sin seguimiento del avance.',
+          data: 'Cursos, rutas, ejercicios, intentos y notas de cada estudiante guardados en PostgreSQL (Supabase), con acceso por rol.',
+          analysis: 'App en Next.js con rutas de aprendizaje, exámenes con modos de seguridad y retos cronometrados; consola de Python con Pyodide para practicar en el navegador; panel de administración para asignar cursos y planes; políticas RLS y migraciones SQL versionadas.',
+          result: 'Una sola plataforma en línea donde el estudiante aprende, practica código y rinde exámenes, y el tutor asigna contenido y revisa el avance en tiempo real.'
+        }
+      },
+      {
         id: 16,
         title: 'Asistente RAG corporativo con GPTs',
         description: 'Asistente de IA que responde preguntas en lenguaje natural sobre documentos internos y datos de la empresa. Usa GPTs de ChatGPT Enterprise y una base vectorial para recuperar el contexto relevante antes de responder. En desarrollo. Proyecto de empresa (código privado).',
@@ -409,7 +424,7 @@ export class DataService {
       group('Data & Analytics', ['Python', 'pandas', 'NumPy', 'scikit-learn', 'matplotlib', 'seaborn', 'Jupyter', 'Machine Learning']),
       group('Bases de Datos & SQL', ['SQL Server', 'SQL avanzado (CTEs, ventanas)', 'MySQL', 'MongoDB']),
       group('Visualización & BI', ['Power BI', 'DAX', 'Modelado de datos', 'Excel avanzado']),
-      group('Desarrollo de Software', ['Java', 'C# / .NET', 'TypeScript', 'Angular', 'Flutter / Dart', 'FastAPI']),
+      group('Desarrollo de Software', ['Java', 'C# / .NET', 'TypeScript', 'Angular', 'Next.js / React', 'Supabase', 'Flutter / Dart', 'FastAPI']),
       group('IA Generativa', ['ChatGPT Enterprise', 'GPTs personalizados', 'RAG', 'Bases vectoriales']),
       group('Ingeniería de Datos', ['ETL con Python', 'Prefect', 'Integración de APIs']),
       group('DevOps & Herramientas', ['Docker', 'Git', 'GitHub', 'GitLab', 'VS Code', 'Visual Studio']),
@@ -430,7 +445,7 @@ export class DataService {
     if (this.en) return LANGUAGES_EN.map(l => ({ ...l }));
     return [
       { name: 'Español', level: 'Nativo' },
-      { name: 'Inglés', level: 'Básico' }
+      { name: 'Inglés', level: 'Intermedio' }
     ];
   }
 

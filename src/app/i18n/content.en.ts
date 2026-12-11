@@ -14,6 +14,16 @@ export const PROJECTS_EN: Record<number, {
   description: string;
   caseStudy?: { problem: string; data: string; analysis: string; result: string };
 }> = {
+  17: {
+    title: 'Studio — Interactive Learning Platform',
+    description: 'Multi-user web platform for studying through learning paths, courses, exams and challenges. Includes a public Data Science and Machine Learning path with an in-browser Python console (NumPy, Pandas, scikit-learn), no installation needed. Admin, tutor and student roles with Supabase Auth and Row Level Security, real-time notifications, PDF certificates and an installable mobile app (PWA).',
+    caseStudy: {
+      problem: 'Studying data science and other subjects meant jumping between PDFs, videos and tools that had to be installed, with no way to track progress.',
+      data: 'Courses, paths, exercises, attempts and each student\'s grades stored in PostgreSQL (Supabase), with role-based access.',
+      analysis: 'Next.js app with learning paths, exams with security modes and timed challenges; a Pyodide Python console for in-browser practice; an admin panel to assign courses and study plans; RLS policies and versioned SQL migrations.',
+      result: 'A single online platform where students learn, practice code and take exams, while tutors assign content and follow progress in real time.'
+    }
+  },
   16: {
     title: 'Corporate RAG assistant with GPTs',
     description: 'AI assistant that answers natural-language questions about internal documents and company data. It uses ChatGPT Enterprise GPTs and a vector database to retrieve the relevant context before answering. In progress. Company project (private code).'
@@ -162,7 +172,7 @@ export const EDUCATION_EN: Record<string, { degree: string; period: string }> = 
 
 export const LANGUAGES_EN: { name: string; level: string }[] = [
   { name: 'Spanish', level: 'Native' },
-  { name: 'English', level: 'Basic' }
+  { name: 'English', level: 'Intermediate' }
 ];
 
 export const EVENTS_EN: Record<number, { date: string; description: string; title?: string }> = {
